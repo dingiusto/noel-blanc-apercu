@@ -1,0 +1,8 @@
+System.register(["./data-legacy-Be9Mnqpk.js","./schemas-legacy-CRaQ5zYj.js"],function(e,s){"use strict";var t,r,a,n,i,l,o,c;return{setters:[function(e){t=e.c,r=e.a,a=e.b,n=e.j,i=e.m},function(e){l=e.o,o=e.a,c=e.s}],execute:function(){
+/**
+       * @license lucide-react v0.544.0 - ISC
+       *
+       * This source code is licensed under the ISC license.
+       * See the LICENSE file in the root directory of this source tree.
+       */
+var e=t("arrow-right",[["path",{d:"M5 12h14",key:"1ays0h"}],["path",{d:"m12 5 7 7-7 7",key:"xquz4c"}]]),s=l({title:c(),entries:o(l({name:c(),title:c(),url:c()}))});function d(s){var t=s.entry;return n.jsx("a",{href:t.url,className:"group block rounded-xl border border-gray-200 bg-white p-5 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-figaro-light hover:shadow-md",children:n.jsxs("div",{className:"flex items-center justify-between gap-4 font-sans",children:[n.jsxs("div",{className:"min-w-0",children:[n.jsx("div",{className:"truncate text-base font-semibold text-figaro-dark transition-colors group-hover:text-figaro-normal",children:t.title}),n.jsxs("div",{className:"text-xs text-gray-400",children:[t.name,".html"]})]}),n.jsx(e,{"aria-hidden":!0,className:"size-5 shrink-0 text-gray-300 transition-colors group-hover:text-figaro-normal"})]})})}function h(){var e=r(a(["entries"],"./entries.json",s)).data,t=e.entries.length;return n.jsxs("div",{className:"column py-8",children:[n.jsx("h1",{className:"mb-1",children:e.title}),n.jsxs("p",{className:"mb-6 font-sans text-sm text-gray-500",children:[t," entr",t>1?"ies":"y"," disponible",t>1?"s":""]}),n.jsx("div",{className:"flex flex-col gap-3",children:e.entries.map(function(e){return n.jsx(d,{entry:e},e.name)})})]})}i(n.jsx(h,{}))}}});

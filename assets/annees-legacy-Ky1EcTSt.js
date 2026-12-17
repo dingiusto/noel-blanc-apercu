@@ -1,1 +1,0 @@
-System.register(["./schemas-legacy-BOytilTc.js","./index-legacy-D0NN8omr.js","./stations-legacy-CnENzJ90.js"],function(t,e){"use strict";var s,n,c;return{setters:[function(t){s=t.m,n=t.j},function(t){c=t.A},null],execute:function(){s(n.jsx(c,{}),{strict:!1})}}});
