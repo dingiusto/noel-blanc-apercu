@@ -1,0 +1,25 @@
+{
+  "title": "Noël blanc en France",
+  "entries": [
+    {
+      "name": "annees",
+      "title": "Les stations où il a neigé le 25 décembre, année par année depuis 1986",
+      "url": "./annees.html"
+    },
+    {
+      "name": "apercu",
+      "title": "Aperçu des trois cartes Noël blanc",
+      "url": "./apercu.html"
+    },
+    {
+      "name": "chances",
+      "title": "Nombre de Noëls où il a neigé, station par station, depuis 1986",
+      "url": "./chances.html"
+    },
+    {
+      "name": "dernier",
+      "title": "Depuis quand n’a-t-il pas neigé à Noël près de chez vous ?",
+      "url": "./dernier.html"
+    }
+  ]
+}

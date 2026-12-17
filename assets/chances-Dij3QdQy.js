@@ -1,0 +1,1 @@
+import{m as t,j as o}from"./schemas-3kbtkQTm.js";import{C as r}from"./index-Ci02MyIw.js";import"./textes-CXIeNBe-.js";import"./stations-m4sNXXcw.js";function m(){import.meta.url,import("_").catch(()=>1),(async function*(){})().next()}t(o.jsx(r,{}),{strict:!1});export{m as __vite_legacy_guard};

@@ -1,0 +1,1 @@
+System.register(["./schemas-legacy-BOytilTc.js","./index-legacy-DcmkU-zq.js","./textes-legacy-CXYbJgAB.js","./stations-legacy-OieiabZW.js"],function(e,t){"use strict";var s,n,c;return{setters:[function(e){s=e.m,n=e.j},function(e){c=e.D},null,null],execute:function(){s(n.jsx(c,{}),{strict:!1})}}});
