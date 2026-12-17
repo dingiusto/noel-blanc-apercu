@@ -1,0 +1,1 @@
+System.register(["./data-legacy-Be9Mnqpk.js","./index-legacy-D9R5IKz7.js","./carte-lieux-legacy-BXapxEzS.js","./legende-legacy-CdUM925u.js","./schemas-legacy-CRaQ5zYj.js"],function(e,t){"use strict";var c,s,n;return{setters:[function(e){c=e.m,s=e.j},function(e){n=e.D},null,null,null],execute:function(){c(s.jsx(n,{}),{strict:!1})}}});
