@@ -1,0 +1,25 @@
+{
+  "title": "Noël blanc en France",
+  "entries": [
+    {
+      "name": "annees",
+      "title": "Où y avait-il de la neige au sol le 25 décembre, année par année depuis 1986",
+      "url": "./annees.html"
+    },
+    {
+      "name": "apercu",
+      "title": "Aperçu des trois cartes Noël blanc",
+      "url": "./apercu.html"
+    },
+    {
+      "name": "chances",
+      "title": "Nombre de Noëls avec de la neige au sol depuis 1986",
+      "url": "./chances.html"
+    },
+    {
+      "name": "dernier",
+      "title": "Depuis quand n’y a-t-il pas eu de neige à Noël près de chez vous ?",
+      "url": "./dernier.html"
+    }
+  ]
+}
