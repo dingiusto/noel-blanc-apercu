@@ -1,1 +1,0 @@
-import{m as t,j as o}from"./data-D7iz3Uiz.js";import{A as r}from"./index-VutIkaiK.js";import"./stations-Gds_3_z7.js";function m(){import.meta.url,import("_").catch(()=>1),(async function*(){})().next()}t(o.jsx(r,{}),{strict:!1});export{m as __vite_legacy_guard};
