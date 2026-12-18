@@ -1,0 +1,1 @@
+import{m as t,j as r}from"./data-D7iz3Uiz.js";import{D as o}from"./index-lW0PUVyJ.js";import"./carte-lieux-DogiNTwm.js";import"./stations-Gds_3_z7.js";import"./schemas-C6jU_O_h.js";function i(){import.meta.url,import("_").catch(()=>1),(async function*(){})().next()}t(r.jsx(o,{}),{strict:!1});export{i as __vite_legacy_guard};

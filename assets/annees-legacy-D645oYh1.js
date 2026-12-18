@@ -1,1 +1,0 @@
-System.register(["./data-legacy-Be9Mnqpk.js","./index-legacy-DqGvYjA8.js","./legende-legacy-CdUM925u.js"],function(e,t){"use strict";var n,s,c;return{setters:[function(e){n=e.m,s=e.j},function(e){c=e.A},null],execute:function(){n(s.jsx(c,{}),{strict:!1})}}});
